@@ -37,6 +37,8 @@ também verifica parte da acessibilidade (ver [Conformidade](Conformidade#acessi
 > → cliente → agenda → agendamento → pagamento → visão financeira). Não há teste de navegador no repositório (os e2e
 > atuais são da API) e parte do fluxo ainda não existe. Planejar a ferramenta (ex.: Playwright) e o teste.
 
+Para testar o sistema à mão pela interface, siga o [Roteiro de teste](Roteiro-de-Teste).
+
 ## Metas e valores de cobertura
 
 | Escopo | Meta | Valor na `main` (SonarCloud, 3/dez/2026) |

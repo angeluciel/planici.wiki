@@ -8,6 +8,7 @@
 - [Deploy e operação](Deploy-e-Operacao)
 - [Como contribuir](Como-Contribuir)
 - [Qualidade e testes](Qualidade-e-Testes)
+- [Roteiro de teste](Roteiro-de-Teste)
 - [Conformidade](Conformidade)
 
 **Repositório**
